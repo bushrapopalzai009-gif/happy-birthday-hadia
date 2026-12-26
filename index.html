@@ -40,7 +40,7 @@
 <section class="quote"><blockquote>“Some people make university feel a little more like home. You’re that person for me.”</blockquote><cite>with so much love, for Hadia</cite></section>
 <section class="letter" id="letter"><div class="eyebrow">open when you need a reminder</div><h2>Dear Hadia Khalid,</h2><p>Happy birthday to my university best friend from the very first semester. Thank you for being my secret keeper, my safe place, and one of the sweetest people I know. Your pure heart makes everyone around you feel loved. I hope this year brings you all the happiness, love, and beautiful little moments you give to everyone around you. You deserve the absolute best. I'm so lucky to have you — here's to all the memories still waiting for us!</p><p class="signature">Love you lots ♡</p><p class="signoff">With all my love, <strong>Bushra Popalzai</strong></p></section>
 </main>
-<footer class="footer">a little corner of the internet, made just for <b>Hadia Khalid</b> · love, Bushra ♡ · <a href="assets/hadia-birthday-qr.png" download>download the QR code</a></footer>
+<footer class="footer">a little corner of the internet, made just for <b>Hadia Khalid</b> · love, Bushra ♡ · <a href="assets/hadia-birthday-qr.png" download>download the QR code</a> · <a href="assets/hadia-birthday-qr-cute.png" download>get the cute card</a></footer>
 </div><button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button><div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview"><button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></div><div class="toast" id="toast" role="status">Hadia Khalid, you are so loved! — Bushra ♡</div>
 <script>const button=document.getElementById('surprise'),toast=document.getElementById('toast');let timer;
 button.addEventListener('click',e=>{toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),2600);for(let i=0;i<26;i++){const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✿','✨','✦'][Math.floor(Math.random()*5)];h.style.left=(e.clientX+(Math.random()-.5)*220)+'px';h.style.top=(e.clientY+(Math.random()-.5)*60)+'px';h.style.color=['#df7890','#bd627b','#e4ad68','#fff'][Math.floor(Math.random()*4)];h.style.fontSize=(18+Math.random()*18)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),1900)}});
@@ -52,6 +52,7 @@ document.querySelectorAll('.pin img').forEach(img=>img.addEventListener('click',
 function closeLightbox(){lightbox.classList.remove('open');document.body.style.overflow=''}
 document.getElementById('lightboxClose').addEventListener('click',closeLightbox);lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});</script>
 </body></html>
+
 
 
 
